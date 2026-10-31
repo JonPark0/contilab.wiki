@@ -12,7 +12,7 @@ evaluation metrics with proper statistics.
 | [Getting Started](Getting-Started) | Install, first run, reading the report |
 | [Architecture](Architecture) | Modules, data flow, the ensemble axis, raw-log-first metrics |
 | [Methods](Methods) | Scenarios and the CL strategies: Naive, Joint, EWC, LwF, ER, DER++, A-GEM, LoRA-per-task |
-| [Consolidation](Consolidation) | Train-then-consolidate: Task Arithmetic, TIES-Merging, multi-teacher distillation |
+| [Consolidation](Consolidation) | Train-then-consolidate: Task Arithmetic, TIES-Merging, multi-teacher and teacher → student continual distillation |
 | [Metrics](Metrics) | Every metric with its formula and reference, statistics, figures |
 | [Benchmarks](Benchmarks) | Split/Permuted MNIST, Split CIFAR, text5, synthetic streams |
 | [Performance](Performance) | vmap ensembles, torch.compile, bf16, measured throughput |
