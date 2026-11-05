@@ -16,7 +16,7 @@ evaluation metrics with proper statistics.
 | [Metrics](Metrics) | Every metric with its formula and reference, statistics, figures |
 | [Benchmarks](Benchmarks) | Split/Permuted MNIST, Split CIFAR, text5, synthetic streams |
 | [Performance](Performance) | vmap ensembles, torch.compile, bf16, measured throughput |
-| [Results](Results) | CPU study: 12 methods × 6 benchmarks (3–6 seeds), tuned comparison, rankings, findings |
+| [Results](Results) | CPU study: 16 methods × 6 benchmarks (3–6 seeds), tuned comparison, rankings, findings |
 | [Configuration](Configuration) | Profiles, presets, experiment matrices, sweeps, overrides |
 | [Running Experiments](Running-Experiments) | CLI, run directories, resume, reports, post-hoc metrics |
 | [Extending](Extending) | Adding a strategy, metric, benchmark or consolidator |
